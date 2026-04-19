@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AI4RA website
+    url: https://ai4ra.uidaho.edu
+    about: Learn more about the project and its public-facing work.
+  - name: General contact
+    url: https://ai4ra.uidaho.edu/contact/
+    about: Use the website contact form for collaboration questions or general inquiries.
+  - name: Newsletters and updates
+    url: https://ai4ra.uidaho.edu/newsletters/
+    about: Read project updates and find the mailing list sign-up path.

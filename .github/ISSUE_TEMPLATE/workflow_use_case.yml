@@ -1,0 +1,71 @@
+name: Workflow or use case
+description: Share a research administration workflow, pain point, or interoperability need
+title: "[Use case]: "
+labels:
+  - needs-triage
+  - use-case
+body:
+  - type: markdown
+    attributes:
+      value: |
+        AI4RA values practitioner knowledge. You do not need to propose a full solution to contribute a useful use case.
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      description: Pick the option that is closest to your perspective
+      options:
+        - Research administrator or program staff
+        - Institutional leader or steward
+        - Data, reporting, or systems professional
+        - Developer or technical collaborator
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What workflow, handoff, reporting task, or interoperability problem is creating friction?
+      placeholder: Describe the challenge in plain language.
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_process
+    attributes:
+      label: Current process
+      description: How is this handled today?
+      placeholder: Manual review, spreadsheet export, email handoff, system limitation, etc.
+
+  - type: textarea
+    id: desired_outcome
+    attributes:
+      label: Desired outcome
+      description: What would a better outcome look like for the people doing the work?
+    validations:
+      required: true
+
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints or risks
+      description: Note privacy, compliance, policy, staffing, or system constraints that matter.
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples or artifacts
+      description: Share sanitized examples, screenshots, or links if they help explain the problem.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I removed secrets, credentials, and sensitive data from this submission.
+          required: true
+        - label: I am comfortable discussing this workflow in a public repository.
+          required: true
