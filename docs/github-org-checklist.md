@@ -1,12 +1,12 @@
 # AI4RA GitHub Org Setup Checklist
 
-This package is intended for a repository named `.github` inside the `AI4RA` organization.
+This repository is the live `.github` repository for the `AI4RA` organization.
 
 ## Org profile basics
 
 - Set the organization description in GitHub. Suggested starting point: `Open, trustworthy infrastructure for research administration.`
 - Set the organization website to `https://ai4ra.uidaho.edu`
-- Make sure the org avatar is uploaded and looks good at small sizes
+- Upload or confirm the org avatar using `docs/ai4ra-github-avatar.png`
 - Verify that `profile/README.md` is committed on the default branch of the `.github` repo
 
 ## Useful profile links
@@ -17,10 +17,10 @@ This package is intended for a repository named `.github` inside the `AI4RA` org
 
 ## Repository presentation
 
-- Pin `prompt-library` now that it is public
-- Add additional pinned repositories as more ecosystem projects go public
+- Pin the current public-facing AI4RA repositories that best represent the triad and adjacent work
+- Revisit pinned repos as private projects become public or as priorities change
 - Decide whether to make selected organization members public
-- Consider enabling GitHub Discussions if you want a shared Q and A or idea space
+- Decide whether to enable GitHub Discussions directly on selected repositories or use the separate `AI4RA/discussions` repository for a shared technical conversation space
 
 ## Security and governance follow-up
 
@@ -37,4 +37,4 @@ This package is intended for a repository named `.github` inside the `AI4RA` org
 
 ## Content note
 
-As of 2026-04-19, the AI4RA organization has one public repository: `prompt-library`. The profile README in this package is written to be honest about that while still describing the broader AI4RA ecosystem.
+Keep this org repo focused on shared entry points and organization-level defaults. Detailed product contracts, dataset catalogs, harness capabilities, and evaluation semantics should stay in their owning repositories.

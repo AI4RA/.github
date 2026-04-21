@@ -1,37 +1,39 @@
 # AI4RA
 
-AI4RA is a community of practice working to make research administration more open, interoperable, and trustworthy. We bring together research administrators, institutional leaders, data and systems teams, and technical collaborators to build shared language, shared learning, and shared public infrastructure.
+AI4RA builds open, trustworthy, reusable infrastructure for research administration.
 
-## Why AI4RA exists
+This GitHub organization is the home for AI4RA's public-facing technical products and shared assets: prompt and schema libraries, evaluation datasets, execution harnesses, MCP servers, and related reusable infrastructure. In contrast, `ui-insight` should generally remain the home for UI implementations of those products.
 
-- Research administration teams often face the same reporting, workflow, and data problems in isolation.
-- Those pressures land especially hard on institutions with limited staffing, aging systems, and uneven technical capacity.
-- AI4RA turns shared challenges into shared infrastructure, with governance, documentation, and practitioner feedback treated as first-class work.
+## How the repos fit together
 
-## What we are building
+A core AI4RA pattern is the evaluation triad:
 
-- Shared language and data models that improve interoperability and reduce translation burden.
-- Open operational tools and workflows that institutions can inspect, adapt, and improve.
-- AI-enabled workflows designed with explicit boundaries, human review, and clear accountability.
+- [`AI4RA/prompt-library`](https://github.com/AI4RA/prompt-library): prompts, skills, agents, schemas, and component contracts
+- [`AI4RA/evaluation-data-sets`](https://github.com/AI4RA/evaluation-data-sets): datasets, artifacts, and scoring references
+- `AI4RA/evaluation-harness`: the execution leg that discovers components and datasets, runs evaluations, and records provenance
+- [`ui-insight/AI4RA-UDM`](https://github.com/ui-insight/AI4RA-UDM): the shared UDM foundation where applicable
 
-The broader ecosystem is being shaped around three connected layers:
+These repositories are coordinated, but they are not interchangeable. Each owns a distinct contract surface and version history.
 
-- **AI4RA UDM** for shared language and interoperability
-- **OpenERA** for open operational workflows and services
-- **Vandalizer** for governed AI-enabled workflow support
+## Current repositories of note
 
-## Current public work
+- [`prompt-library`](https://github.com/AI4RA/prompt-library): versioned prompts, skills, agents, schemas, and component contracts
+- [`evaluation-data-sets`](https://github.com/AI4RA/evaluation-data-sets): datasets, artifacts, and scoring references for evaluation
+- `evaluation-harness`: evaluation execution, provenance capture, and reproducible run artifacts
+- `mcp-efr`: emerging MCP-based workflow support in the AI4RA ecosystem
 
-- [`prompt-library`](https://github.com/AI4RA/prompt-library): versioned prompts, skills, agents, and evaluation data used across AI4RA applications
+Other repositories in the organization are either nascent projects or org-supporting infrastructure.
 
-More public repositories will appear here as ecosystem projects mature.
+## Boundary with ui-insight
 
-## Who should engage
+- `AI4RA` should be the home for reusable public-facing products, contracts, catalogs, datasets, harnesses, MCP servers, and related technical assets.
+- `ui-insight` should be the home for UI implementations, application shells, and end-user-facing interfaces that consume those products.
 
-- Research administrators and program staff
-- Institutional leaders and operational stewards
-- Data, reporting, and systems professionals
-- Open-source contributors and implementation partners
+This is a working organizational boundary rather than a frozen one. If you think a repository is living in the wrong place, we want that feedback.
+
+## Feedback welcome
+
+We are still shaping the best structure for the AI4RA repository ecosystem. Feedback on repo boundaries, triad coordination, and what belongs in `AI4RA` versus `ui-insight` is welcome.
 
 ## Start here
 
